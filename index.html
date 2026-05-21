@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ancient Egypt</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d0b05;
+    color:white;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+}
+
+nav h1{
+    color:gold;
+    font-family:'Cinzel',serif;
+    font-size:32px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    font-size:18px;
+}
+
+nav ul li a:hover{
+    color:gold;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1572252009286-268acec5ca0a?q=80&w=1974&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h2{
+    font-size:75px;
+    font-family:'Cinzel',serif;
+    color:gold;
+    animation:fadeIn 2s ease;
+}
+
+.hero-content p{
+    margin-top:20px;
+    font-size:22px;
+    max-width:850px;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.hero button{
+    margin-top:35px;
+    padding:15px 40px;
+    border:none;
+    background:gold;
+    color:black;
+    font-size:18px;
+    border-radius:40px;
+    cursor:pointer;
+    transition:0.4s;
+    font-weight:bold;
+}
+
+.hero button:hover{
+    transform:scale(1.1);
+    background:white;
+}
+
+/* SECTIONS */
+
+section{
+    padding:120px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:60px;
+    color:gold;
+    font-family:'Cinzel',serif;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:#1a170d;
+    border:1px solid rgba(255,215,0,0.2);
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.5s;
+    box-shadow:0 0 20px rgba(255,215,0,0.1);
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(255,215,0,0.4);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    color:gold;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.card-content p{
+    line-height:1.8;
+    color:#ddd;
+}
+
+/* TIMELINE */
+
+.timeline{
+    position:relative;
+    max-width:1000px;
+    margin:auto;
+}
+
+.timeline::after{
+    content:'';
+    position:absolute;
+    width:6px;
+    background:gold;
+    top:0;
+    bottom:0;
+    left:50%;
+    margin-left:-3px;
+}
+
+.container{
+    padding:20px 40px;
+    position:relative;
+    width:50%;
+}
+
+.container.left{
+    left:0;
+}
+
+.container.right{
+    left:50%;
+}
+
+.content{
+    padding:20px;
+    background:#1a170d;
+    border-radius:15px;
+    border:1px solid rgba(255,215,0,0.2);
+}
+
+.content h3{
+    color:gold;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:black;
+    color:#aaa;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+nav{
+    padding:20px;
+}
+
+nav ul{
+    gap:15px;
+}
+
+.hero-content h2{
+    font-size:50px;
+}
+
+.timeline::after{
+    left:31px;
+}
+
+.container{
+    width:100%;
+    padding-left:70px;
+    padding-right:25px;
+}
+
+.container.right{
+    left:0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <h1>Egypt</h1>
+
+    <ul>
+        <li><a href="#history">History</a></li>
+        <li><a href="#pharaohs">Pharaohs</a></li>
+        <li><a href="#gods">Gods</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>Ancient Egypt</h2>
+
+<p>
+Discover the mysterious world of pyramids, pharaohs, mummies, and powerful gods.
+Travel through one of the greatest civilizations in human history.
+</p>
+
+<button onclick="scrollToSection()">Explore Egypt</button>
+
+</div>
+
+</section>
+
+<!-- HISTORY -->
+
+<section id="history">
+
+<h2 class="section-title">The Great Civilization</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568322445389-f64ac2515020?q=80&w=1974&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Pyramids</h3>
+<p>
+The pyramids were giant tombs built for pharaohs. The Great Pyramid of Giza is one of the Seven Wonders of the Ancient World.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590077428593-a55bb07c4665?q=80&w=1974&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Mummies</h3>
+<p>
+Egyptians believed in life after death. They preserved bodies through mummification to prepare for the afterlife.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578926375605-eaf7559b1458?q=80&w=1974&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Hieroglyphics</h3>
+<p>
+Ancient Egyptians used hieroglyphics as a writing system filled with symbols and artistic characters.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PHARAOHS -->
+
+<section id="pharaohs">
+
+<h2 class="section-title">Legendary Pharaohs</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Tutankhamun_Mask.jpg">
+
+<div class="card-content">
+<h3>Tutankhamun</h3>
+<p>
+Known as the Boy King, Tutankhamun became famous after his tomb was discovered almost completely intact.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ramesses_II_at_Luxor_Temple.jpg">
+
+<div class="card-content">
+<h3>Ramesses II</h3>
+<p>
+One of Egypt's most powerful rulers who built massive temples and monuments across Egypt.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Nofretete_Neues_Museum.jpg">
+
+<div class="card-content">
+<h3>Nefertiti</h3>
+<p>
+Famous queen known for her beauty and influence during Egypt's golden age.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- GODS -->
+
+<section id="gods">
+
+<h2 class="section-title">Egyptian Gods</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="card-content">
+<h3>Ra</h3>
+<p>
+The sun god and one of the most important deities in Egyptian mythology.
+</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Anubis</h3>
+<p>
+God of mummification and protector of the dead, usually shown with a jackal head.
+</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Osiris</h3>
+<p>
+God of the afterlife and resurrection who ruled the underworld.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section id="timeline">
+
+<h2 class="section-title">Egypt Timeline</h2>
+
+<div class="timeline">
+
+<div class="container left">
+<div class="content">
+<h3>3100 BC</h3>
+<p>Upper and Lower Egypt united under King Narmer.</p>
+</div>
+</div>
+
+<div class="container right">
+<div class="content">
+<h3>2600 BC</h3>
+<p>The Great Pyramid of Giza was built.</p>
+</div>
+</div>
+
+<div class="container left">
+<div class="content">
+<h3>1332 BC</h3>
+<p>Tutankhamun became Pharaoh.</p>
+</div>
+</div>
+
+<div class="container right">
+<div class="content">
+<h3>30 BC</h3>
+<p>Egypt became part of the Roman Empire.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+Ancient Egypt Website | Created by Abdullah
+</p>
+
+</footer>
+
+<script>
+
+function scrollToSection(){
+    document.getElementById("history").scrollIntoView({
+        behavior:"smooth"
+    });
+}
+
+/* STAR EFFECT */
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.style.position="fixed";
+star.style.width="2px";
+star.style.height="2px";
+star.style.background="white";
+star.style.borderRadius="50%";
+
+star.style.top=Math.random()*100+"vh";
+star.style.left=Math.random()*100+"vw";
+
+star.style.opacity=Math.random();
+
+document.body.appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
